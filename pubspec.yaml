@@ -1,7 +1,7 @@
 name: ham_contest_parser
 description: A simple parser for Ham radio contests.
 version: 0.0.1
-# repository: https://github.com/my_org/my_repo
+repository: https://github.com/LiveUser/ham_contest_parser
 
 environment:
   sdk: ^3.14.0
